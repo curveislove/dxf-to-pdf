@@ -1,0 +1,11 @@
+*
+!.gitignore
+!Cargo.toml
+!Cargo.lock
+!README.md
+!Layers.ico
+!initial.png
+!app.rc
+!build.rs
+!src/
+!src/*.rs
